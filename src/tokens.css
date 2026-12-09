@@ -1,0 +1,73 @@
+/* Design tokens the hosted File runtime normally provides, plus the page shell around the app. */
+:root {
+    color-scheme: light;
+    --ds-terracotta: #c95f5b;
+    --ds-orange: #e36d42;
+    --ds-ochre: #d8b76a;
+    --ds-olive: #a8af6d;
+    --ds-seafoam: #7f9c7d;
+    --ds-mint: #c0e1dc;
+    --ds-blue: #5c76ad;
+    --ds-indigo: #706f9c;
+    --ds-purple: #987fa0;
+    --ds-salmon: #d99091;
+    --ds-pink: #fac7c2;
+    --ds-background-1: #ffffff;
+    --ds-background-2: #fdfcfb;
+    --ds-background-3: #dacbc0;
+    --ds-foreground-1: #4d3533;
+    --ds-foreground-2: rgb(77 53 51 / 0.7);
+    --ds-foreground-3: rgb(77 53 51 / 0.5);
+    --ds-foreground-4: rgb(77 53 51 / 0.2);
+    --ds-foreground-5: rgb(77 53 51 / 0.05);
+    --ds-border: var(--ds-foreground-4);
+    --ds-hairline: rgb(77 53 51 / 0.1);
+    --ds-muted: #f6f2ef;
+    --ds-primary: var(--ds-foreground-1);
+    --ds-on-primary: #fdfcfb;
+    --ds-success: #73a89a;
+    --ds-success-wash: rgb(115 168 154 / 0.1);
+    --ds-danger: #ed313e;
+    --ds-danger-wash: rgb(237 49 62 / 0.1);
+    --ds-radius: 12px;
+    --ds-radius-compact: 8px;
+    --ds-control: 44px;
+    --ds-control-compact: 32px;
+    --ds-page: #f4efec;
+    --ds-raised: var(--ds-muted);
+    --ds-ink: var(--ds-foreground-1);
+    --ds-ink-2: var(--ds-foreground-2);
+    --ds-ink-3: var(--ds-foreground-3);
+    --ds-ink-4: var(--ds-foreground-4);
+    --ds-red: var(--ds-danger);
+    --ds-teal: var(--ds-success);
+    --ds-hover: var(--ds-foreground-5);
+}
+
+body {
+    margin: 0;
+    -webkit-text-size-adjust: 100%;
+    text-size-adjust: 100%;
+}
+
+/* The card the hosted File page draws around the app. */
+.file-card {
+    box-sizing: border-box;
+    background: var(--ds-background-1);
+    color: var(--ds-ink);
+    max-width: 780px;
+    margin: 0 auto;
+    min-height: 100vh;
+    min-height: 100dvh;
+    padding: 20px 16px calc(28px + env(safe-area-inset-bottom));
+}
+
+@media (min-width: 640px) {
+    .file-card {
+        min-height: 0;
+        margin: 28px auto;
+        padding: 32px 28px 40px;
+        border-radius: 18px;
+        box-shadow: 0 1px 2px rgb(77 53 51 / 0.05), 0 24px 60px -44px rgb(77 53 51 / 0.4);
+    }
+}
