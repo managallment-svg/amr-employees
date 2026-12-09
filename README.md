@@ -21,7 +21,7 @@ npm run build    # يبني الموقع في مجلد docs/
 
 ## PWA
 
-- `public/manifest.webmanifest` — الاسم، الأيقونات، `display: standalone`، اتجاه RTL.
+- `public/manifest.json` — الاسم، الأيقونات، `display: standalone`، اتجاه RTL.
 - `public/icons/` — أيقونات 192 و512 وmaskable 512 وأيقونة iOS.
 - `sw.js` — يُبنى تلقائيًا من `sw-template.js` عند `npm run build`، وبيخزّن قشرة التطبيق (HTML/JS/CSS/الخطوط/الأيقونات) عشان التطبيق يفتح بسرعة ويفتح أوفلاين. طلبات Supabase لا تُخزَّن أبدًا.
 - زر «ثبّت التطبيق» يظهر تلقائيًا لما المتصفح يسمح بالتثبيت، وعلى سفاري iOS بيظهر تنبيه «إضافة إلى الشاشة الرئيسية».

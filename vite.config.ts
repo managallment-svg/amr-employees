@@ -21,7 +21,7 @@ function serviceWorker(): import('vite').Plugin {
     name: 'amr-service-worker',
     apply: 'build',
     generateBundle(_options, bundle) {
-      const precache = new Set<string>(['./', './index.html', './manifest.webmanifest']);
+      const precache = new Set<string>(['./', './index.html', './manifest.json']);
       for (const name of Object.keys(bundle)) {
         if (/\.(js|css|woff2|png|svg)$/.test(name)) precache.add('./' + name);
       }
