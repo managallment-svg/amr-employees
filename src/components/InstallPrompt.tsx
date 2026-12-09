@@ -57,6 +57,8 @@ export function InstallPrompt() {
             window.__installed = true;
             setInstallEvent(null);
         };
+        // The browser can offer the install before this screen mounts (the login screen renders first).
+        if (window.__installPrompt) setInstallEvent(window.__installPrompt);
         window.addEventListener('beforeinstallprompt', onPrompt);
         window.addEventListener('appinstalled', onInstalled);
         return () => {

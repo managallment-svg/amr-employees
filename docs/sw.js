@@ -1,5 +1,5 @@
 /* AMR service worker. Shell cached for instant launch and offline open; data always goes to the network. */
-const CACHE = 'amr-shell-20261209094554';
+const CACHE = 'amr-shell-20261209095315';
 const PRECACHE = [
   "./",
   "./index.html",
@@ -10,7 +10,7 @@ const PRECACHE = [
   "./assets/plex-ar-600-0pRdybE_.woff2",
   "./assets/plex-ar-700-DrtBj6UE.woff2",
   "./assets/index-BKGVteAT.css",
-  "./assets/index-BQCdu-wx.js",
+  "./assets/index-CJw3uD-e.js",
   "./icons/icon-192.png",
   "./icons/icon-512.png",
   "./icons/icon-maskable-512.png",
